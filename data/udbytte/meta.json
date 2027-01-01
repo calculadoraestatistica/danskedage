@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:48:27Z",
+  "updated_at": "2027-01-01T17:40:40Z",
   "source": "Yahoo Finance (Nasdaq Copenhagen)",
   "tickers": 41,
   "years": [
@@ -21,6 +21,6 @@
     2026
   ],
   "total_events": 535,
-  "recent_events": 10,
+  "recent_events": 6,
   "upcoming": 0
 }
